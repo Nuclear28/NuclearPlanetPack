@@ -13,7 +13,7 @@ A custom planet pack for **Kerbal Space Program (1.12.x)** featuring custom Scat
 ## Requirements
 * **[Kopernicus](https://github.com/kopernicus/kopernicus/releases)**
 * **[ModuleManager](https://github.com/KSP-ModularManagement/ModuleManager)**
-* **[Scatterer](https://github.com/lghassen/scatterer) (optional)**
+* **[Scatterer](https://github.com/lghassen/scatterer) (optional but highly recommended)**
 
 ## Installation
 1. Download the repository (`Code` -> `Download ZIP`).
