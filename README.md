@@ -5,11 +5,11 @@ A custom planet pack for **Kerbal Space Program (1.12.x)** featuring custom Scat
 ## Planets
 * Breeze - Cold eccentric planet with methane seas.
 * Ignis & Thalassa - Binary planet system between Duna and Dres with mutual eclipses:
-  * Ignis - Arid canyon world with inverted amber-blue scattering.
-  * Thalassa - Turquoise ocean archipelago world with rocky fjords.
-* Carbonia - Graphite-diamond dwarf planet on an eccentric orbit with a dust ring.
+  * Ignis - Vulcanic planet.
+  * Thalassa - Tropical planet.
+* Carbonia - Graphite-diamond dwarf planet.
 * Boreas - Polar ice giant (90° inclination) with a ring system.
-  * Nivalis - Harsh icy moon of Boreas featuring contrasting frozen biomes: snow plains, cryogenic dunes, frozen lakes, jagged ridges.
+  * Nivalis - Icy moon of Boreas featuring contrasting frozen biomes.
 
 
 ## Requirements
