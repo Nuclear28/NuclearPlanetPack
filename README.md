@@ -17,4 +17,4 @@ A custom planet pack for **Kerbal Space Program (1.12.x)** featuring custom Scat
 * **[Scatterer](https://github.com/lghassen/scatterer) (optional but highly recommended)**
 * **[EVE Redux](https://github.com/LGhassen/EnvironmentalVisualEnhancements) (optional but highly recommended)**
 * **[Parallax Continued](https://github.com/Gameslinx/Parallax-Continued) (optional but highly recommended)**
-* **[Planetshine](https://github.com/PapaJoesSoup/ksp-planetshine)(optional but highly recommended)**
+* **[Planetshine] (https://github.com/PapaJoesSoup/ksp-planetshine)(optional but highly recommended)**
