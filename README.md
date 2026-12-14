@@ -13,13 +13,7 @@ A custom planet pack for **Kerbal Space Program (1.12.x)** featuring custom Scat
 
 
 ## Requirements
-* **[Kopernicus](https://github.com/kopernicus/kopernicus/releases)**
-* **[ModuleManager](https://github.com/KSP-ModularManagement/ModuleManager)**
+* **[Kopernicus](https://github.com/kopernicus/kopernicus)**
 * **[Scatterer](https://github.com/lghassen/scatterer) (optional but highly recommended)**
 * **[EVE Redux](https://github.com/LGhassen/EnvironmentalVisualEnhancements) (optional but highly recommended)**
 * **[Parallax Continued](https://github.com/Gameslinx/Parallax-Continued) (optional but highly recommended)**
-  
-## Installation
-1. Download the repository (`Code` -> `Download ZIP`).
-2. Extract and rename the folder to `NuclearPlanetPack`.
-3. Place it into `Kerbal Space Program/GameData/` (path: `GameData/NuclearPlanetPack/Config/...`).
