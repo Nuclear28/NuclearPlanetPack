@@ -5,16 +5,16 @@
 
 # NuclearPlanetPack
 
-A custom planet pack for **Kerbal Space Program (1.12.x)** featuring custom Scatterer atmospheres(not finished yet), oceans, biomes, and full science reports.
+A custom planet pack for **Kerbal Space Program (1.12.x)**
 
 ## Planets
 * Breeze - Cold eccentric planet with methane seas.
-* Ignis & Thalassa - Binary planet system between Duna and Dres with mutual eclipses:
+* Ignis & Thalassa - Binary planet system:
   * Ignis - Vulcanic planet.
   * Thalassa - Tropical planet.
 * Carbonia - Graphite-diamond dwarf planet.
 * Boreas - Polar ice giant (90° inclination) with a ring system.
-  * Nivalis - Icy moon of Boreas featuring contrasting frozen biomes.
+  * Nivalis - Icy moon of Boreas.
 
 
 ## Requirements
