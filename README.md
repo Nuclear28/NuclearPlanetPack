@@ -28,7 +28,7 @@ A custom planet pack for **Kerbal Space Program (1.12.x)** featuring custom Scat
 
 | | | |
 | :---: | :---: | :---: |
-| ![Screenshot 4](assets/screenshot4.png) | ![Screenshot 5](assets/screenshot5.png) | ![Screenshot 8](assets/screenshot8.png) |
+| ![Screenshot 4](assets/screenshot4.png) | ![Screenshot 5](assets/screenshot5.png) | ![Screenshot 9](assets/screenshot9.png) |
 | ![Screenshot 11](assets/screenshot11.png) | ![Screenshot 12](assets/screenshot12.png) | ![Screenshot 14](assets/screenshot14.png) |
 | ![Screenshot 15](assets/screenshot15.png) | ![Screenshot 16](assets/screenshot16.png) | ![Screenshot 17](assets/screenshot17.png) |
 | ![Screenshot 19](assets/screenshot19.png) | ![Screenshot 20](assets/screenshot20.png) | ![Screenshot 22](assets/screenshot22.png) |
